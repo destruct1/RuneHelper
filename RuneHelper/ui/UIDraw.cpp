@@ -475,8 +475,8 @@ bool DrawLeague(UIManager& ui)
     UIState& state = ui.State();
     AppConfig& config = ui.ConfigDraft();
     bool changed = false;
-    constexpr const char* leagues[] = { "Forbidden Rites",   "HC Forbidden Rites", "Runes of Aldur",
-                                        "HC Runes of Aldur", "Standard",           "Hardcore" };
+    constexpr const char* leagues[] = { "Conquerors of Wraeclast", "HC Conquerors of Wraeclast", "Forbidden Rites",
+                                        "HC Forbidden Rites",      "Standard",                   "Hardcore" };
     const auto pick = [&config, &changed, &ui](std::string league)
     {
         if (league.empty() || league == config.priceLeague)

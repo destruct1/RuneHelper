@@ -88,8 +88,8 @@ void TestConfigLeagues()
     CheckEqual(league("Rise of the Abyssal"), "Rise of the Abyssal", "an unknown league survives");
     CheckEqual(league("HC Rise of the Abyssal"), "HC Rise of the Abyssal", "an unknown hardcore league survives");
     CheckEqual(league("  Padded League  "), "Padded League", "surrounding spaces are trimmed");
-    CheckEqual(league(""), "Forbidden Rites", "an empty league falls back");
-    CheckEqual(league("   "), "Forbidden Rites", "a blank league falls back");
+    CheckEqual(league(""), "Conquerors of Wraeclast", "an empty league falls back");
+    CheckEqual(league("   "), "Conquerors of Wraeclast", "a blank league falls back");
     CheckEqual(league("Bad\nLeague\tName"), "BadLeagueName", "control characters are dropped");
     CheckEqual(static_cast<int>(league(std::string(200, 'x')).size()), 64, "a long league is capped");
 }
@@ -555,7 +555,7 @@ void TestConfigLoadMalformed()
         CheckEqual(values.regionX, 0, "a string region keeps the default");
         CheckEqual(values.regionY, 7, "a well-typed field next to it is read");
         Check(values.ocrEnabled, "a string boolean keeps the default");
-        CheckEqual(values.priceLeague, "Forbidden Rites", "a null league keeps the default");
+        CheckEqual(values.priceLeague, "Conquerors of Wraeclast", "a null league keeps the default");
         CheckEqual(values.overlayFontSize, 30, "the font size is read");
         Check(values.overlayIcons, "a config written before the icon switch shows currency icons");
         Check(values.autoPriceColors, "a config written before automatic colors uses them");
